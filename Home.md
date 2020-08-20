@@ -1,4 +1,5 @@
 # MOS Excel 365&2019　一般レベル(アソシエイト)の学習ログ
+MOS Excel 365&2019　一般レベル(アソシエイト)の資格取得に向けて学んだことをまとめています。
 
 ## 出題内容参考サイト
 [Microsoft office Specialist](https://mos.odyssey-com.co.jp/outline/excel365and2019.html)
